@@ -1,0 +1,19 @@
+{
+  "name": "dayy-bail",
+  "version": "1.0.0",
+  "description": "Custom Baileys by Dayy — pairing, gradient ASCII, auto follow channel.",
+  "main": "index.js",
+  "keywords": ["baileys", "whatsapp", "md", "bot", "dayy"],
+  "author": "Dayy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Day-del-art/dayy-bail.git"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "github:WhiskeySockets/Baileys",
+    "chalk": "latest",
+    "gradient-string": "latest",
+    "pino": "latest"
+  }
+}
